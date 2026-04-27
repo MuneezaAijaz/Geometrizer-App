@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Geometizer</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="card">
+    <h1>The Geometizer</h1>
+    <p class="sub">Circle circumference &amp; area calculator</p>
+
+    <hr/>
+
+    <label for="radius">Radius</label>
+    <input type="number" id="radius" placeholder="Enter radius..." min="0" step="any"/>
+    <p class="error" id="error-msg">Please enter a valid positive number.</p>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <div class="results" id="results">
+      <div class="row">
+        <span>Circumference</span>
+        <strong id="circ-out">—</strong>
+      </div>
+      <div class="row">
+        <span>Area</span>
+        <strong id="area-out">—</strong>
+      </div>
+    </div>
+
+    <p class="note">Created By | Muneeza Aijaz</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

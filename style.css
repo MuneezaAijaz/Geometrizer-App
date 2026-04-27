@@ -1,0 +1,162 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f172a;
+  color: #eaeaea;
+  padding: 20px;
+}
+
+/* ===== CARD ===== */
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 36px;
+  border-radius: 16px;
+  background: #1e293b;
+  border: 1px solid #2a3445;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== TEXT ===== */
+h1 {
+  font-size: 1.6rem;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.sub {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+/* ===== DIVIDER ===== */
+hr {
+  border: none;
+  border-top: 1px solid #2a3445;
+  margin-bottom: 20px;
+}
+
+/* ===== LABEL ===== */
+label {
+  font-size: 0.75rem;
+  color: #cbd5e1;
+  margin-bottom: 6px;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ===== INPUT ===== */
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #2a3445;
+  background: #0f172a;
+  color: #fff;
+  outline: none;
+  transition: 0.2s;
+}
+
+/* remove arrows */
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+input:focus {
+  border-color: #4f7ef7;
+  box-shadow: 0 0 8px rgba(79,126,247,0.5);
+}
+
+/* ===== ERROR ===== */
+.error {
+  display: none;
+  font-size: 0.75rem;
+  color: #f87171;
+  margin-top: 6px;
+}
+
+.error.visible {
+  display: block;
+}
+
+/* ===== BUTTON ===== */
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #4f7ef7;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #3b6ce0;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* ===== RESULTS ===== */
+.results {
+  display: none;
+  margin-top: 18px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #2a3445;
+}
+
+.results.visible {
+  display: block;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #2a3445;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row span {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.row strong {
+  color: #4f7ef7;
+}
+
+/* ===== FOOTER ===== */
+.note {
+  text-align: center;
+  font-size: 0.7rem;
+  color: #64748b;
+  margin-top: 16px;
+}
